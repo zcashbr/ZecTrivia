@@ -1,5 +1,7 @@
 # ZecQuiz Discord Bot and Trivia Platform
 
+ZecQuiz is the trivia game [Zcash Brasil](https://github.com/zcashbr) runs on Discord to teach people about Zcash and privacy. This repository holds the Discord bot that hosts the quizzes, a REST API to manage trivia and questions, and a web dashboard for organizers. English and Brazilian Portuguese are supported.
+
 The platform runtime provides the API, dashboard, and Discord bot:
 
 - `npm start` builds and starts the TypeScript API and persisted Discord trivia runtime.
@@ -124,3 +126,7 @@ npm run build
 ```
 
 The approved architecture and rollout plan is documented in [docs/trivia-platform-plan.md](docs/trivia-platform-plan.md).
+
+## License
+
+[MIT](LICENSE).
